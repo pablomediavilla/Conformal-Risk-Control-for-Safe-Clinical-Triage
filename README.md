@@ -1,6 +1,4 @@
-================================================================================
-CMT Paper ID: 14 — Conformal Risk Control for Safe Clinical Triage
-================================================================================
+Conformal Risk Control for Safe Clinical Triage
 
 Author: Pablo Mediavilla Vázquez (pablo.mediavillavazquez@aalto.fi)
 Course: AI in Health Technologies, Aalto University
