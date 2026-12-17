@@ -1,4 +1,4 @@
-Conformal Risk Control for Safe Clinical Triage
+<h1>Conformal Risk Control for Safe Clinical Triage</h1>
 
 Author: Pablo Mediavilla Vázquez (pablo.mediavillavazquez@aalto.fi)
 Course: AI in Health Technologies, Aalto University
