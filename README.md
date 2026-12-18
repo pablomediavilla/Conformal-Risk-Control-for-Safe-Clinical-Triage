@@ -57,15 +57,3 @@ following notebook cells and saved outputs:
   Reads the 200-split evaluation results and saves results/dermamnist_results.png 
   (Figure 1 in the report) and results/breastmnist_results.png (Figure 2 in the 
   report).
-
-
-CONTRIBUTION STATEMENT
---------------------------------------------------------------------------------
-* Pablo Mediavilla Vázquez: 
-  Formulated the research question and experimental design, ran the feature 
-  extraction and 200-split conformal triage experiments, analyzed the results, 
-  and wrote the final report.
-
-* AI Tools — Gemini: 
-  Assisted with structuring the notebook cells, debugging runtime and conformal 
-  quantile edge cases, and formatting the Springer LNCS LaTeX template.
